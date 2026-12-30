@@ -1,96 +1,52 @@
-## Hi, I'm Melika
+# Hi, I'm Melika Kheirieh
 
-I build **Python backend systems where AI, data, and automation workflows need clear contracts, durable state, tests, and observable failure modes**.
+**AI Engineer · Applied AI · Agentic Systems · Python Backend**
 
-My focus is turning uncertain or failure-prone behavior into controlled software: explicit service boundaries, database-backed state, retries, safety checks, evaluation workflows, and debuggable failure paths.
+I build applied AI systems that combine language models, structured data, and backend engineering to solve real-world problems. I'm particularly interested in evidence-grounded decision-making, agentic workflows, evaluation, and reliable execution.
 
-I am especially interested in systems where LLMs, background workers, search projections, and data pipelines are treated as reliable components inside testable software.
+## Featured projects
 
----
+### [NL2SQL Copilot](https://github.com/melika-kheirieh/nl2sql-copilot)
 
-## Featured Systems
+A safety-first text-to-SQL system that treats model-generated queries as untrusted proposals. Features schema-aware context, execution guards, verification, bounded repair, evaluation, and observability.
 
-### NL2SQL Copilot
+[Interactive demo](https://huggingface.co/spaces/melikakheirieh/nl2sql-copilot) · Python, FastAPI, SQL, Docker, Prometheus, Grafana
 
-Safety-first NL-to-SQL backend for converting natural-language questions into validated SQL through a staged pipeline.
+### [FastAPI Ticket Search Service](https://github.com/melika-kheirieh/fastapi-ticket-search-service)
 
-**What it demonstrates**
+A support-ticket backend with PostgreSQL as the source of truth and Elasticsearch as a rebuildable search projection. Implements a transactional outbox, asynchronous synchronization, ownership authorization, and recovery.
 
-- schema-aware context construction
-- LLM-generated SQL treated as a proposal, not blindly executed
-- SELECT-only and single-statement safety checks before database access
-- verification and bounded repair
-- structured failure contracts
-- evaluation workflows, metrics, and observability
+Python, FastAPI, PostgreSQL, Elasticsearch, Celery, Redis, Docker
 
-**Stack:** Python, FastAPI, SQL, PostgreSQL/SQLite, Docker, Prometheus, Grafana, tests
+### [Email Relationship Modeling](https://github.com/melika-kheirieh/email-relationship-modeling)
 
-https://github.com/melika-kheirieh/nl2sql-copilot
+An evidence-grounded email analysis pipeline for identity resolution, conversation threading, and directional relationship profiles. Explicitly represents uncertainty, validates source evidence, and documents evaluated rule-based, LLM, and embedding alternatives.
 
----
+Python, entity resolution, evaluation, deterministic processing, pytest
 
-### FastAPI Ticket Search Service
+### [Case Resolution RAG](https://github.com/melika-kheirieh/case-resolution-rag)
 
-Backend service for managing support tickets in PostgreSQL and making them searchable through an Elasticsearch projection.
+An evidence-first refund-resolution workflow that retrieves policy, checks operational constraints, gates AI-generated responses, and records auditable decisions. Includes golden-case evaluations for safe resolution, abstention, and failure handling.
 
-**What it demonstrates**
+Python, FastAPI, PostgreSQL, pgvector, RAG, evaluation
 
-- PostgreSQL as the durable source of truth
-- Elasticsearch as a rebuildable search projection
-- transactional outbox events for ticket-to-search synchronization
-- Celery worker and beat scheduler for async outbox processing
-- Redis-backed background runtime
-- reindex flow for projection recovery
-- request IDs, structured logs, health checks, Docker Compose, tests, and CI
+### [LLM Agent API](https://github.com/melika-kheirieh/llm-agent-api)
 
-**Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Elasticsearch, Celery, Redis, Docker Compose, pytest, GitHub Actions
+An asynchronous agent runtime with explicit routing, scoped tool access, domain-aware verification, recovery, and durable execution traces.
 
-https://github.com/melika-kheirieh/fastapi-ticket-search-service
+Python, FastAPI, LangGraph, SQLAlchemy, PostgreSQL
 
----
+### [Async Job API](https://github.com/melika-kheirieh/async-job-api)
 
-### Async Job API
+A durable background-job service with guarded lifecycle transitions, retries, cancellation, idempotency, and stuck-job recovery.
 
-Backend reliability project for asynchronous job processing with inspectable job state and explicit failure handling.
-
-**What it demonstrates**
-
-- FastAPI API layer for job creation and status tracking
-- Celery + Redis background processing
-- PostgreSQL-backed job lifecycle state
-- retry handling, terminal failures, and stuck-job recovery
-- idempotency keys to avoid duplicate job creation
-- service/repository boundaries, Docker Compose, tests, and CI
-
-**Stack:** Python, FastAPI, Celery, Redis, PostgreSQL, SQLAlchemy, Alembic, Docker Compose, pytest, GitHub Actions
-
-https://github.com/melika-kheirieh/async-job-api
-
----
-
-## Engineering Style
-
-I care about:
-
-- clear API and service boundaries
-- fail-closed behavior before risky execution
-- database-backed state for inspectability
-- explicit error contracts
-- tests that do not depend on live external services
-- logs, metrics, traces, or evaluation artifacts that make failures visible
-
-I like building systems that are small enough to reason about, but structured enough to grow.
-
----
+Python, FastAPI, Celery, Redis, PostgreSQL, Docker
 
 ## Background
 
-- Former Business Data Analyst at Divar, working with SQL-heavy analytics, Airflow, PySpark, metrics, and data quality workflows
-- M.Sc. in Artificial Intelligence from the University of Tehran
-- Focused on Python backend engineering, LLM systems, data workflows, async processing, and reliability-minded AI applications
+- Former Business Data Analyst at Divar — SQL-heavy analytics, Airflow, PySpark, product metrics, and data quality.
+- M.Sc. in Artificial Intelligence, University of Tehran.
 
----
+I care about explicit system boundaries, evidence and evaluation, reproducible tests, and making failure modes visible rather than hiding them behind a model.
 
-## Links
-
-LinkedIn: https://www.linkedin.com/in/melika-kheirieh-03a7b5176/
+[LinkedIn](https://www.linkedin.com/in/melika-kheirieh-03a7b5176/)
